@@ -31,8 +31,8 @@ Automated test suite for [SauceDemo](https://www.saucedemo.com) — a demo e-com
 
 ```bash
 # Clone the repo
-git clone <repo-url>
-cd saucedemo_tests
+git clone https://github.com/Georgi-Chanev/saucedemo-test-automation.git
+cd saucedemo-test-automation
 
 # Install dependencies
 pip install -r requirements.txt
